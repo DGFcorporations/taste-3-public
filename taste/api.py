@@ -1,3 +1,4 @@
+# Seat: pax
 """Private HTTP v1 adapter with bounded bodies and sanitized failures."""
 
 from __future__ import annotations

@@ -1,3 +1,4 @@
+# Seat: pax
 """Trusted runtime settings; all writable paths belong to this repository."""
 
 from __future__ import annotations

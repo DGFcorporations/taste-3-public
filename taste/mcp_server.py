@@ -1,3 +1,4 @@
+# Seat: pax
 """Exactly four MCP tools with the HTTP service's business payloads."""
 
 from __future__ import annotations

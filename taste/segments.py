@@ -1,3 +1,4 @@
+# Seat: pax
 """Fixed J1 segmentation and shared, deterministic task identity."""
 
 from __future__ import annotations

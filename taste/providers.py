@@ -1,3 +1,4 @@
+# Seat: pax
 """Explicit cloud adapters and the disclosed, deterministic P3 baseline."""
 
 from __future__ import annotations

@@ -1,3 +1,4 @@
+# Seat: pax
 """Lazy CPU MiniLM inference with repository-local downloads and bounded vectors."""
 
 from __future__ import annotations

@@ -1,3 +1,4 @@
+# Seat: pax
 """Compile one coherent taste snapshot into a stable v1 packet."""
 
 from __future__ import annotations

@@ -1,3 +1,4 @@
+# Seat: pax
 """Intent echo and elimination evidence, with durable unattended review."""
 
 from __future__ import annotations

@@ -1,3 +1,4 @@
+# Seat: pax
 """UTC validity policy and read-only temporal views over coherent snapshots."""
 
 from __future__ import annotations

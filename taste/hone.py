@@ -1,3 +1,4 @@
+# Seat: pax
 """Best-of-three selection with irreversible, task-wide SQLite reservations."""
 
 from __future__ import annotations

@@ -1,3 +1,4 @@
+# Seat: pax
 """Private operator commands; activation requires an exact interactive review."""
 
 from __future__ import annotations

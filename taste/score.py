@@ -1,3 +1,4 @@
+# Seat: pax
 """Auditable rules gate with cost-shaped, validated borderline judging."""
 
 from __future__ import annotations

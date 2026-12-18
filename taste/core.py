@@ -1,3 +1,4 @@
+# Seat: pax
 """Seed-inclusive one-hop retrieval over one immutable corpus revision."""
 
 from __future__ import annotations

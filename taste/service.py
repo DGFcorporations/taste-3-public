@@ -1,3 +1,4 @@
+# Seat: pax
 """Shared use cases, validation, dependency ownership, and safe diagnostics."""
 
 from __future__ import annotations

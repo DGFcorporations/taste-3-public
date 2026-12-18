@@ -1,3 +1,4 @@
+# Seat: pax
 """One atomic persistence call records rationale and real content evidence."""
 
 from __future__ import annotations

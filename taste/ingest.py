@@ -1,3 +1,4 @@
+# Seat: pax
 """Conservative, text-only extraction creates proposals, never approval."""
 
 from __future__ import annotations

@@ -1,3 +1,4 @@
+# Seat: pax
 """Stable domain failures shared by HTTP, MCP, and local policy."""
 
 

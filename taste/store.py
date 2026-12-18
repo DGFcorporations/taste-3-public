@@ -1,3 +1,4 @@
+# Seat: pax
 """SQLite persistence owns all durable taste transitions and their invariants."""
 
 from __future__ import annotations

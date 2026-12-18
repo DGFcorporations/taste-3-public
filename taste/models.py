@@ -1,3 +1,4 @@
+# Seat: pax
 """Independent TASTE v1 wire models and temporal graph atoms."""
 
 from __future__ import annotations
